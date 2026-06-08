@@ -1,0 +1,6 @@
+{
+  "name": "VIN History Report Preview",
+  "description": "Pre-purchase vehicle history inspection report and package pricing selection dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
